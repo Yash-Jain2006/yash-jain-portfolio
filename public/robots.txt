@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome Google, Bing, Image & AI Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Host: https://jainyash.cv
+Sitemap: https://jainyash.cv/sitemap.xml

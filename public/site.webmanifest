@@ -1,0 +1,26 @@
+{
+  "name": "Yash Jain — Cloud & Full-Stack Engineer",
+  "short_name": "Yash Jain",
+  "description": "Official portfolio and resume of Yash Jain — Cloud Computing & Full-Stack Software Engineer (jainyash.cv).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060513",
+  "theme_color": "#060513",
+  "icons": [
+    {
+      "src": "/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://jainyash.cv/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jainyash.cv/yash-jain.jpg</image:loc>
+      <image:title>Yash Jain — Cloud &amp; Full-Stack Software Engineer</image:title>
+      <image:caption>Yash Jain, Cloud Computing and Full-Stack Software Engineer based in Indore, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jainyash.cv/og-yash-jain.jpg</image:loc>
+      <image:title>Yash Jain Official Portfolio — jainyash.cv</image:title>
+      <image:caption>Official engineering portfolio of Yash Jain — Co-Founder at SKiL MATRiX, AWS &amp; Oracle Certified.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jainyash.cv/Yash_Jain_Resume.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

@@ -356,3 +356,16 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(167, 139, 250, 0.65);
 }
+
+/* Hero "// MINDSET" card — deeper glass + soft violet halo so it reads premium over the video */
+.mindset-card {
+  background: linear-gradient(
+    155deg,
+    rgba(28, 22, 58, 0.62) 0%,
+    rgba(9, 8, 26, 0.78) 100%
+  );
+  box-shadow:
+    0 24px 60px -18px rgba(0, 0, 0, 0.9),
+    0 0 36px -14px rgba(139, 92, 246, 0.45),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}

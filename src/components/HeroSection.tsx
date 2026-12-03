@@ -93,6 +93,32 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     setParallax({ x: nx, y: ny });
   };
 
+  const mindsetCard = (
+    <Tilt3DCard
+      maxTilt={9}
+      glareColor="rgba(167, 139, 250, 0.22)"
+      className="glass-card mindset-card rounded-2xl px-4 py-3.5 max-w-[17.5rem] w-full space-y-1.5"
+    >
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-5 top-0 h-px bg-gradient-to-r from-transparent via-violet-300/70 to-transparent"
+      />
+      <p className="font-mono-tech text-[11px] tracking-[0.22em] uppercase text-violet-300/85">
+        // MINDSET
+      </p>
+      <p className="font-display text-sm sm:text-base font-semibold text-white leading-relaxed">
+        Architect · Build · Deploy · Scale
+      </p>
+      <div className="pt-2 border-t border-violet-400/15 flex items-center justify-between gap-2 text-[11px] font-mono-tech text-slate-400">
+        <span>AWS · GCP · Web</span>
+        <span className="inline-flex items-center gap-1.5 text-emerald-400 shrink-0">
+          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)]" />
+          3 Live Domains
+        </span>
+      </div>
+    </Tilt3DCard>
+  );
+
   return (
     <section
       id="top"
@@ -105,9 +131,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         className="pointer-events-none absolute inset-x-0 top-0 -bottom-16 -z-10 overflow-hidden"
         style={{
           WebkitMaskImage:
-            'linear-gradient(to bottom, #000000 0%, #000000 62%, rgba(0,0,0,0.92) 70%, rgba(0,0,0,0.74) 77%, rgba(0,0,0,0.48) 84%, rgba(0,0,0,0.24) 90%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
+            'linear-gradient(to bottom, #000000 0%, #000000 70%, rgba(0,0,0,0.9) 76%, rgba(0,0,0,0.7) 82%, rgba(0,0,0,0.46) 87%, rgba(0,0,0,0.22) 92%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
           maskImage:
-            'linear-gradient(to bottom, #000000 0%, #000000 62%, rgba(0,0,0,0.92) 70%, rgba(0,0,0,0.74) 77%, rgba(0,0,0,0.48) 84%, rgba(0,0,0,0.24) 90%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
+            'linear-gradient(to bottom, #000000 0%, #000000 70%, rgba(0,0,0,0.9) 76%, rgba(0,0,0,0.7) 82%, rgba(0,0,0,0.46) 87%, rgba(0,0,0,0.22) 92%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
         }}
       >
         <div
@@ -258,24 +284,38 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           </div>
         </div>
 
-        {/* RIGHT COLUMN: Floating Glassy "// MINDSET" Card Positioned Below Hoodie Print */}
-        <div className="lg:col-span-5 flex flex-col items-start lg:items-end justify-end lg:min-h-[440px] pointer-events-auto">
-          <Tilt3DCard
-            maxTilt={9}
-            glareColor="rgba(167, 139, 250, 0.22)"
-            className="glass-card rounded-2xl px-4 py-3.5 max-w-[17.5rem] w-full space-y-1.5 lg:mr-0 lg:mt-56 bg-[#09081a]/55 backdrop-blur-md"
+        {/* RIGHT COLUMN (< lg only): In-flow "// MINDSET" card. On lg+ the card is anchored to the video scene below. */}
+        <div className="lg:hidden flex justify-start">{mindsetCard}</div>
+      </div>
+
+      {/* SCENE-ANCHORED "// MINDSET" CARD (lg+): Lives in the same object-cover coordinate space as the hero video,
+          so it always sits on the chair back — below the hoodie print and clear of the book stack — at every viewport size. */}
+      <div
+        className="hidden lg:block pointer-events-none absolute inset-x-0 top-0 -bottom-16 z-10 overflow-hidden"
+        style={{ containerType: 'size' }}
+      >
+        <div
+          className="absolute left-1/2 top-1/2"
+          style={{
+            width: 'max(100cqw, calc(100cqh * 16 / 9))',
+            height: 'max(100cqh, calc(100cqw * 9 / 16))',
+            transform: `translate(-50%, -50%) translate3d(${(-parallax.x * 0.5).toFixed(1)}px, ${(
+              -parallax.y * 0.45
+            ).toFixed(1)}px, 0) scale(1.015)`,
+            transition: 'transform 0.25s ease-out',
+          }}
+        >
+          <div
+            className="absolute pointer-events-auto w-[17.5rem]"
+            style={{
+              // Right edge at ~86% of the frame: books start at ~89%, so they and their spine labels stay fully visible.
+              // Clamped so the card never leaves the viewport on narrow/tall screens where the frame is cropped.
+              right: 'max(13.8%, calc((100% - 100cqw) / 2 + 2rem))',
+              top: 'min(60.5%, calc(50% + 50cqh - 4rem - 14rem))',
+            }}
           >
-            <p className="font-mono-tech text-[11px] tracking-[0.22em] uppercase text-violet-300/85">
-              // MINDSET
-            </p>
-            <p className="font-display text-sm sm:text-base font-semibold text-white leading-relaxed">
-              Architect · Build · Deploy · Scale
-            </p>
-            <div className="pt-2 border-t border-violet-400/15 flex items-center justify-between gap-2 text-[11px] font-mono-tech text-slate-400">
-              <span>AWS · GCP · Web</span>
-              <span className="text-emerald-400 shrink-0">3 Live Domains</span>
-            </div>
-          </Tilt3DCard>
+            {mindsetCard}
+          </div>
         </div>
       </div>
 

@@ -258,12 +258,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           </div>
         </div>
 
-        {/* RIGHT COLUMN: Floating Glassy "// MINDSET" Card Positioned Below Hoodie Print */}
+        {/* RIGHT COLUMN: Floating Glassy "// MINDSET" Card Positioned Below Hoodie Print & Clear of Books */}
         <div className="lg:col-span-5 flex flex-col items-start lg:items-end justify-end lg:min-h-[440px] pointer-events-auto">
           <Tilt3DCard
             maxTilt={9}
             glareColor="rgba(167, 139, 250, 0.22)"
-            className="glass-card rounded-2xl px-4 py-3.5 max-w-[17.5rem] w-full space-y-1.5 lg:mr-0 lg:mt-56 bg-[#09081a]/55 backdrop-blur-md"
+            className="glass-card rounded-2xl px-4 py-3 max-w-[16.5rem] w-full space-y-1.5 lg:mr-44 xl:mr-52 lg:mt-60 bg-[#09081a]/55 backdrop-blur-md"
           >
             <p className="font-mono-tech text-[11px] tracking-[0.22em] uppercase text-violet-300/85">
               // MINDSET

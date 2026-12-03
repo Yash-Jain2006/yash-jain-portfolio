@@ -105,9 +105,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         className="pointer-events-none absolute inset-x-0 top-0 -bottom-16 -z-10 overflow-hidden"
         style={{
           WebkitMaskImage:
-            'linear-gradient(to bottom, #000000 0%, #000000 62%, rgba(0,0,0,0.92) 70%, rgba(0,0,0,0.74) 77%, rgba(0,0,0,0.48) 84%, rgba(0,0,0,0.24) 90%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
+            'linear-gradient(to bottom, #000000 0%, #000000 76%, rgba(0,0,0,0.88) 82%, rgba(0,0,0,0.62) 88%, rgba(0,0,0,0.32) 94%, rgba(0,0,0,0) 100%)',
           maskImage:
-            'linear-gradient(to bottom, #000000 0%, #000000 62%, rgba(0,0,0,0.92) 70%, rgba(0,0,0,0.74) 77%, rgba(0,0,0,0.48) 84%, rgba(0,0,0,0.24) 90%, rgba(0,0,0,0.07) 96%, rgba(0,0,0,0) 100%)',
+            'linear-gradient(to bottom, #000000 0%, #000000 76%, rgba(0,0,0,0.88) 82%, rgba(0,0,0,0.62) 88%, rgba(0,0,0,0.32) 94%, rgba(0,0,0,0) 100%)',
         }}
       >
         <div
@@ -263,7 +263,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           <Tilt3DCard
             maxTilt={9}
             glareColor="rgba(167, 139, 250, 0.22)"
-            className="glass-card rounded-2xl px-4 py-3 max-w-[16.5rem] w-full space-y-1.5 lg:mr-44 xl:mr-52 lg:mt-60 bg-[#09081a]/55 backdrop-blur-md"
+            className="glass-card rounded-2xl px-4 py-3 max-w-[16.5rem] w-full space-y-1.5 lg:mr-28 xl:mr-32 lg:mt-64 bg-[#09081a]/55 backdrop-blur-md"
           >
             <p className="font-mono-tech text-[11px] tracking-[0.22em] uppercase text-violet-300/85">
               // MINDSET

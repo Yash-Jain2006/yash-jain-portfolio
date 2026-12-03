@@ -20,5 +20,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Host: https://jainyash.cv
 Sitemap: https://jainyash.cv/sitemap.xml
